@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="avatar.svg" width="120" alt="AV — Adrien Vasseur" />
+<img src="avatar.svg" width="120" alt="AV - Adrien Vasseur" />
 
 # Adrien Vasseur · `avsr`
 
-**Reverse engineer & malware analyst** — Lyon, France
+**Reverse engineer & malware analyst** - Lyon, France
 
 Windows loaders · info-stealers · C2 protocols · YARA / Sigma
 
